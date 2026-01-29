@@ -1,0 +1,34 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+@model List<Departamento>
+
+<h1>Departamentos SQL</h1>
+
+<table class="table table-info table-bordered">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Nombre</th>
+            <th>Localidad</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach(Departamento dep in Model)
+        {
+            <tr>
+                <td>@dep.Id</td>
+                <td>@dep.Nombre</td>
+                <td>@dep.Localidad</td>
+                <td>
+                    <a class="btn btn-warning" asp-controller="Departamento" asp-action="Edit" asp-route-id="@dep.Id">Edit</a>
+                    <a class="btn btn-danger" asp-controller="Departamento" asp-action="Delete" asp-route-id="@dep.Id">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

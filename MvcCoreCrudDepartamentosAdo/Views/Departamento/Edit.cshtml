@@ -1,0 +1,19 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+@model Departamento
+
+<h1>Modificar departamento</h1>
+
+<form method="POST">
+    <labe>Id</labe>
+    <input type="number" name="id" value="@Model.Id" class="form-control"/>
+    <labe>Nombre</labe>
+    <input type="text" name="nombre" value="@Model.Nombre" class="form-control" />
+    <labe>Localidad</labe>
+    <input type="text" name="localidad" value="@Model.Localidad" class="form-control" />
+    <button class="btn btn-warning">Modificar departamento</button>
+</form>
